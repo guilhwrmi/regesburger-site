@@ -1,0 +1,38 @@
+<header class="topo" data-topo>
+  <div class="topo__faixa">
+    <a class="topo__marca" href="#inicio" aria-label="Reges Burguer, início">
+      <img class="topo__logo" src="./img/reges/logo.webp" alt="" width="200" height="200" decoding="async">
+    </a>
+    <nav class="topo__nav" aria-label="Principal">
+      <div class="topo__grupo" data-suspenso>
+        <button class="topo__link topo__link--suspenso" type="button" aria-expanded="false" aria-controls="menu-cardapio" data-suspenso-botao>Cardápio</button>
+        <div class="topo__suspenso" id="menu-cardapio" data-suspenso-lista><!-- @menu-cardapio topo__opcao --><a class="topo__opcao" href="#pedido">Cardápio completo</a></div>
+      </div>
+      <a class="topo__link" href="#casa">A casa</a>
+      <a class="topo__link" href="#mural">O mural</a>
+      <a class="topo__link" href="%marca:pedido%" target="_blank" rel="noopener">Pedir</a>
+      <a class="topo__link" href="#contato">Contato</a>
+    </nav>
+    <button class="topo__abre" type="button" aria-label="Abrir o menu" aria-expanded="false" aria-controls="gaveta" data-abre-gaveta>
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="gaveta" id="gaveta" role="dialog" aria-modal="true" aria-label="Menu" data-gaveta inert>
+  <div class="gaveta__topo">
+    <a class="topo__marca" href="#inicio" data-fecha-gaveta aria-label="Reges Burguer, início">
+      <img class="topo__logo" src="./img/reges/logo.webp" alt="" width="200" height="200" decoding="async">
+    </a>
+    <button class="gaveta__fecha" type="button" aria-label="Fechar o menu" data-fecha-gaveta><span></span><span></span></button>
+  </div>
+  <nav class="gaveta__nav" aria-label="Menu">
+    <button class="gaveta__link" type="button" aria-expanded="false" data-gaveta-cardapio><span>Cardápio</span><span class="gaveta__sinal" aria-hidden="true">+</span></button>
+    <div class="gaveta__sub" data-gaveta-sub hidden><!-- @menu-cardapio gaveta__opcao --><a class="gaveta__opcao" href="#pedido">Cardápio completo</a></div>
+    <a class="gaveta__link" href="%marca:pedido%" target="_blank" rel="noopener" data-fecha-gaveta><span>Pedir</span><span aria-hidden="true">→</span></a>
+    <a class="gaveta__link" href="#casa" data-fecha-gaveta><span>A casa</span><span aria-hidden="true">→</span></a>
+    <a class="gaveta__link" href="#mural" data-fecha-gaveta><span>O mural</span><span aria-hidden="true">→</span></a>
+    <a class="gaveta__link" href="#contato" data-fecha-gaveta><span>Contato</span><span aria-hidden="true">→</span></a>
+  </nav>
+</div>
+<div class="gaveta__fundo" data-fundo-gaveta hidden></div>

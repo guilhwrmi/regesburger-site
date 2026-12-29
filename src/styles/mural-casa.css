@@ -1,0 +1,8 @@
+/* O mural da casa nova, de Róger Zortéa: a parede em destaque sobre o ferrugem dela. */
+.parede { --foco: var(--branco); position: relative; z-index: 3; width: 100%; padding: clamp(72px, 8vw, 128px) var(--margem); color: var(--branco); background: var(--carvao); text-align: center; }
+.parede__texto { max-width: 720px; margin: 0 auto 40px; font-size: clamp(16px, 1.4vw, 19px); }
+.parede__titulo { margin-bottom: 14px; font-family: var(--fonte-titulo); font-weight: 400; font-size: clamp(42px, 6vw, 88px); line-height: 1.04; text-transform: uppercase; text-wrap: balance; }
+.parede__credito { margin-top: 24px; }
+.parede__obra { max-width: 1440px; margin: 0 auto; }
+.parede__obra img { width: 100%; height: auto; border: 8px solid var(--carvao); border-radius: 10px; box-shadow: 0 24px 60px rgb(0 0 0 / .35); }
+.parede__obra figcaption { margin-top: 14px; font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }

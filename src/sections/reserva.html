@@ -1,0 +1,16 @@
+<button class="reserva-botao" type="button" data-abre-reserva hidden>Reservar mesa</button>
+<dialog class="sacola" data-reserva aria-labelledby="reserva-titulo" data-lenis-prevent>
+  <div class="sacola__topo">
+    <h2 class="sacola__titulo" id="reserva-titulo">Reservar mesa</h2>
+    <button class="sacola__fecha" type="button" data-fecha-reserva aria-label="Fechar">×</button>
+  </div>
+  <form class="sacola__form" data-reserva-form>
+    <label class="campo">Seu nome<input name="nome" autocomplete="name" maxlength="80" required></label>
+    <label class="campo">Telefone com DDD<input name="telefone" type="tel" autocomplete="tel" minlength="10" maxlength="20" required></label>
+    <label class="campo">Pessoas<input name="pessoas" type="number" min="1" max="100" value="2" required></label>
+    <label class="campo">Data e hora<input name="quando" type="datetime-local" required></label>
+    <label class="campo">Observação<input name="obs" maxlength="200"></label>
+    <p class="sacola__nota" data-reserva-nota role="status"></p>
+    <button class="botao botao--tomate sacola__enviar" type="submit"><span>Pedir reserva</span><span class="botao__seta" aria-hidden="true">›</span></button>
+  </form>
+</dialog>

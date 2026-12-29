@@ -1,0 +1,39 @@
+/* Marca Reges. Preto da fachada, creme e laranja do logo, vermelho do letreiro, ferrugem do mural e um verde da casa. */
+:root {
+  --carvao: #120e0c;
+  --carvao-2: #2a1a12;
+  --pao: #f4e7d0;
+  --branco: #fffaef;
+  --cheddar: #f08c1f;
+  --tomate: #bd261b;
+  --mate: #23482f;
+  --ferrugem: #a3421a;
+
+  /* versões para letra sobre o carvão (as cheias ficam apagadas no escuro) */
+  --tomate-claro: #ff6a50;
+  --mate-claro: #8fc79a;
+
+  --fonte: 'Montserrat Variable', 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fonte-titulo: 'Anton', 'Arial Narrow', Impact, sans-serif;
+  --fonte-mao: 'Sacramento', 'Brush Script MT', cursive;
+
+  /* curvas do movimento */
+  --sai-forte: cubic-bezier(.16, 1, .3, 1);
+  --sai: cubic-bezier(.22, 1, .36, 1);
+
+  /* escala de site (seções comuns): 1 px de desenho vale 1 px a partir de 1280 e só encolhe abaixo disso */
+  --su: min(1px, calc(100vw / 1280));
+
+  /* a forma dos botões: uma plaquinha pintada à mão, como a do letreiro, de cantos um nada desiguais. São três
+     para não saírem todos iguais. Os raios são em "em": o desenho acompanha o tamanho da letra de quem usa */
+  --pao-a: .5em .7em .45em .6em;
+  --pao-b: .7em .45em .6em .5em;
+  --pao-c: .55em .55em .7em .45em;
+
+  --margem: clamp(20px, 4vw, 64px);
+  --rasgo: clamp(17px, 2.4vw, 38px);
+}
+
+@media (max-width: 767px) {
+  :root { --su: min(1px, calc(100vw / 390)); }
+}

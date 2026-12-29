@@ -1,0 +1,23 @@
+{
+  "name": "reges-burguer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/montserrat": "6.0.1",
+    "@fontsource/anton": "6.0.1",
+    "@fontsource/kaushan-script": "6.0.0",
+    "@fontsource/poppins": "6.0.0",
+    "@fontsource/sacramento": "6.0.0",
+    "lenis": "1.3.27"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5",
+    "vite": "8.3.8"
+  }
+}

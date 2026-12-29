@@ -1,0 +1,37 @@
+<section class="casa" id="casa" data-casa aria-labelledby="casa-titulo">
+  <span class="rasgo rasgo--topo casa__rasgo" aria-hidden="true"></span>
+  <svg class="so-leitor" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- formas de pedra de rio, uma para cada foto (em fração da caixa, para servirem em qualquer tamanho) -->
+      <clipPath id="forma-a" clipPathUnits="objectBoundingBox"><path d="M.06 .2C.16 .02 .42 .08 .6 .05C.8 .02 .97 .1 .97 .36C.98 .58 .99 .84 .78 .93C.58 1.01 .36 .93 .2 .95C.02 .97 0 .74 .02 .56C.03 .42 0 .3 .06 .2Z"/></clipPath>
+      <clipPath id="forma-b" clipPathUnits="objectBoundingBox"><path d="M.1 .1C.3 0 .5 .08 .7 .04C.9 .01 1 .2 .98 .42C.96 .62 1 .86 .82 .95C.62 1.04 .4 .9 .22 .96C.04 1.01 0 .78 .03 .58C.05 .4 -.02 .22 .1 .1Z"/></clipPath>
+      <clipPath id="forma-c" clipPathUnits="objectBoundingBox"><path d="M.04 .3C.08 .08 .3 .03 .5 .06C.68 .09 .86 0 .95 .2C1.03 .4 .97 .62 .98 .78C.99 .96 .78 1 .58 .96C.4 .93 .2 1.02 .08 .88C-.03 .74 .01 .5 .04 .3Z"/></clipPath>
+    </defs>
+  </svg>
+  <div class="casa__tela">
+    <ul class="casa__selos" aria-label="Sobre a casa">
+      <li class="casa__selo casa__selo--1" data-selo>12 anos<br>de Reges</li>
+      <li class="casa__selo casa__selo--2" data-selo>Casa<br>nova</li>
+      <li class="casa__selo casa__selo--3" data-selo>Espaço<br>maior</li>
+      <li class="casa__selo casa__selo--4" data-selo>Mural<br>exclusivo</li>
+      <li class="casa__selo casa__selo--5" data-selo>Ana<br>Rech</li>
+    </ul>
+
+    <div class="casa__texto">
+      <h2 class="casa__titulo" id="casa-titulo">Casa nova,<br>mesmo Reges</h2>
+      <p>Foram 12 anos no mesmo endereço. Agora o Reges está de casa nova, com mais espaço para a turma e uma parede pintada pelo artista Róger Zortéa. No cardápio: burguer, xis, baurus, filés, entradas e sobremesas.</p>
+    </div>
+
+    <figure class="casa__foto casa__foto--1" data-foto><img src="./img/fotos/parque-640.webp" srcset="./img/fotos/parque-640.webp 640w, ./img/fotos/parque-1200.webp 1200w" sizes="(max-width: 767px) 46vw, 20vw" alt="Salão da casa nova, com banco estofado, árvore e mesas de cadeiras coloridas" width="640" height="427" loading="lazy" decoding="async"></figure>
+    <figure class="casa__foto casa__foto--2" data-foto><img src="./img/fotos/pinhao-640.webp" srcset="./img/fotos/pinhao-640.webp 640w, ./img/fotos/pinhao-1200.webp 1200w" sizes="(max-width: 767px) 46vw, 21vw" alt="Mesa posta com prato ao molho, fritas, arroz e salada" width="640" height="427" loading="lazy" decoding="async"></figure>
+    <figure class="casa__foto casa__foto--3" data-foto><img src="./img/fotos/pao-640.webp" srcset="./img/fotos/pao-640.webp 640w, ./img/fotos/pao-1200.webp 1200w" sizes="(max-width: 767px) 46vw, 27vw" alt="Xis do Reges cortado à vista, com ovo, queijo, alface e tomate" width="640" height="427" loading="lazy" decoding="async"></figure>
+    <figure class="casa__foto casa__foto--4" data-foto>
+      <img src="./img/fotos/chapa-640.webp" srcset="./img/fotos/chapa-640.webp 640w, ./img/fotos/chapa-1200.webp 1200w" sizes="(max-width: 767px) 92vw, 34vw" alt="Burger do Reges com queijo derretido e bacon sobre prato verde" width="640" height="427" loading="lazy" decoding="async">
+      <span class="casa__carimbo" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="selo-volta-casa" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1-148 0"/></defs><text class="selo__texto"><textPath href="#selo-volta-casa" startOffset="0" textLength="452" lengthAdjust="spacing">reges burguer · ana rech · caxias do sul ·</textPath></text><circle class="selo__miolo" cx="100" cy="100" r="52"/></svg>
+        <img class="selo__logo" src="./img/reges/logo.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+      </span>
+    </figure>
+    <figure class="casa__foto casa__foto--5" data-foto><img src="./img/fotos/casa-640.webp" srcset="./img/fotos/casa-640.webp 640w, ./img/fotos/casa-1200.webp 1200w" sizes="(max-width: 767px) 46vw, 25vw" alt="Salão do Reges com o mural de Róger Zortéa ao fundo" width="640" height="427" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
